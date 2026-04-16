@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighter Jet Game</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <!-- New Game UI -->
+        <div id="game-ui">
+            <div class="score-board">SCORE: <span id="score">0</span></div>
+            <div class="level-board">LEVEL: <span id="level">1</span></div>
+            <div class="health-bar-container">
+                <div id="health-fill"></div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="overlay" class="visible">
+            <h1 id="title">Fighter Jet Game</h1>
+            <p id="message">Press "Start" to begin!</p>
+            <button id="startBtn">START GAME</button>
+        </div>
+    </div>
+    <script src="js/game.js"></script>
+</body>
+</html>
